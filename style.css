@@ -1,0 +1,34 @@
+
+.anchors{border: 1px solid black; width: 100%; height: 5%; background: rgb(233, 233, 233);}
+.anchBlock{width: 15%; height: 100%; display: inline; margin-left: 5%;}
+.anchorsButton{color: rgb(67, 67, 67); cursor: pointer; text-decoration: none;}
+
+.title{border: 1px solid black; width: 100%; height: 10%;}
+.titleNameBlock{border: 1px solid black; width: 15%; height: 99%; margin-left: 5%;}
+    .titleName{border: 1px solid black; width: 100%; height: 40%; font-size: 24px; color: rgb(67, 67, 67);}
+    .titleDescription{border: 1px solid black; width: 100%; height: 56%; font-size: 12px; color: rgb(145, 145, 145);}
+
+.informPhoto{border: 1px solid black; width: 100%; height: 70%; background: rgb(233, 233, 233);}
+    .photoBlock{border: 1px solid black; width: 90%; height: 100%; margin-left: 5%;}
+
+.inform{border: 1px solid black; width: 100%; height: 30%; background: greenyellow;}
+    .informationBlock{border: 1px solid white; width: 25%; height: 70%; display: flex;}
+        .miniphoto{border: 1px solid white; width: 30%; height: 100%;}
+        .informTitle{border: 1px solid white; width: 70%; height: 40%;}
+        .informDescript{border: 1px solid white; width: 70%; height: 40%;}
+
+.services{border: 1px solid black; width: 100%; height: 100%; background: rgb(217, 217, 217);}
+
+.aboutUS{border: 1px solid black; width: 100%; height: 100%; background: rgb(233, 233, 233);}
+
+.whyUS{border: 1px solid black; width: 100%; height: 100%;}
+
+.promotion{border: 1px solid black; width: 100%; height: 100%; background: rgb(233, 233, 233);}
+
+.howWeWork{width: 100%; height: 100%; background: rgb(46, 47, 63);}
+
+.review{border: 1px solid black; width: 100%; height: 100%; background: rgb(233, 233, 233);}
+
+.consultation{width: 100%; height: 20%; background: rgb(255, 123, 0);}
+
+.contact{border: 1px solid black; width: 100%; height: 15%; background: rgb(233, 233, 233);}
